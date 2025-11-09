@@ -1,0 +1,14 @@
+D:\programuvannya\uniproject\MyLabWorkNum3\bin\Debug\net8.0\MyLabWorkNum3.exe
+D:\programuvannya\uniproject\MyLabWorkNum3\bin\Debug\net8.0\MyLabWorkNum3.deps.json
+D:\programuvannya\uniproject\MyLabWorkNum3\bin\Debug\net8.0\MyLabWorkNum3.runtimeconfig.json
+D:\programuvannya\uniproject\MyLabWorkNum3\bin\Debug\net8.0\MyLabWorkNum3.dll
+D:\programuvannya\uniproject\MyLabWorkNum3\bin\Debug\net8.0\MyLabWorkNum3.pdb
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\MyLabWorkNum3.GeneratedMSBuildEditorConfig.editorconfig
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\MyLabWorkNum3.AssemblyInfoInputs.cache
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\MyLabWorkNum3.AssemblyInfo.cs
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\MyLabWorkNum3.csproj.CoreCompileInputs.cache
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\MyLabWorkNum3.dll
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\refint\MyLabWorkNum3.dll
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\MyLabWorkNum3.pdb
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\MyLabWorkNum3.genruntimeconfig.cache
+D:\programuvannya\uniproject\MyLabWorkNum3\obj\Debug\net8.0\ref\MyLabWorkNum3.dll
